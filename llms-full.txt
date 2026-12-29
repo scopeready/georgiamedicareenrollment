@@ -14,33 +14,33 @@ are the same whether you enroll with our help or on your own.
 Darin Weidauer, MBA, RSSA — independent Medicare insurance agent, credentialed gerontologist (since 2014),
 Registered Social Security Analyst, and 22-year U.S. Air Force veteran (retired officer). NPN 18580338, GA License #3660495.
 Author of "Retire With Confidence: Medicare, Social Security, and the Money Decisions That Decide Your
-Retirement" (2026 Edition, 295 pages). Former Professor of Aerospace Studies at Loyola Marymount University;
+Retirement" (2027 Edition, 295 pages). Former Professor of Aerospace Studies at Loyola Marymount University;
 has lectured at more than 50 colleges and universities.
 
 ## Free retirement guide
 "Retire With Confidence" is available free at https://georgiamedicareenrollment.com/retirement-guide.html —
 readers request it with name and email and it is emailed to them; nothing downloads directly from the page.
 Six parts / forty-seven chapters: Medicare fundamentals, IRMAA and income traps, Social Security claiming,
-retirement income planning, long-term care and final expense, and a 2026 quick-reference section.
+retirement income planning, long-term care and final expense, and a 2027 quick-reference section.
 
 ## How Medicare fits together
 - Part A: inpatient hospital, skilled nursing, hospice (premium-free for most).
-- Part B: doctors, outpatient, preventive care. 2026 premium $202.90/month; deductible $283.
+- Part B: doctors, outpatient, preventive care. 2027 premium $209.40/month; deductible $292.
 - Part C (Medicare Advantage): a private all-in-one plan bundling A, B, and usually Part D, often $0 premium,
   using a local network. Includes specialized plans: C-SNP (chronic conditions), I-SNP (institutional/facility
   care), and D-SNP (for people with both Medicare and Medicaid).
-- Part D: prescription drug coverage. 2026 out-of-pocket cap $2,100; max deductible $615; national base premium $38.99.
+- Part D: prescription drug coverage. 2027 out-of-pocket cap $2,400; max deductible $700; national base premium $41.33.
 - Medicare Supplement (Medigap): works with Original Medicare, usable with any U.S. provider that accepts Medicare,
   standardized by plan letter; pair with a standalone Part D plan.
 
-## 2026 IRMAA (income-related surcharge), based on 2024 MAGI
-Single / Joint thresholds and 2026 Part B total premium (Part D surcharge added to plan premium):
-- <=$109,000 / <=$218,000: Part B $202.90, Part D +$0.00
-- $109,001-$137,000 / $218,001-$274,000: Part B $284.10, Part D +$14.50
-- $137,001-$171,000 / $274,001-$342,000: Part B $405.80, Part D +$37.50
-- $171,001-$205,000 / $342,001-$410,000: Part B $527.50, Part D +$60.40
-- $205,001-$499,999 / $410,001-$749,999: Part B $649.20, Part D +$83.30
-- >=$500,000 / >=$750,000: Part B $689.90, Part D +$91.00
+## 2027 IRMAA (income-related surcharge), based on 2025 MAGI
+Single / Joint thresholds and 2027 Part B total premium (Part D surcharge added to plan premium):
+- <=$112,000 / <=$224,000: Part B $209.40, Part D +$0.00
+- $112,001-$141,000 / $224,001-$282,000: Part B $293.10, Part D +$15.40
+- $141,001-$177,000 / $282,001-$354,000: Part B $418.80, Part D +$39.70
+- $177,001-$212,000 / $354,001-$424,000: Part B $544.40, Part D +$64.00
+- $212,001-$499,999 / $424,001-$749,999: Part B $670.00, Part D +$88.30
+- >=$500,000 / >=$750,000: Part B $711.80, Part D +$96.40
 
 ## Veterans (TRICARE For Life and VA)
 - TRICARE For Life requires Medicare Part A and B; pays secondary to Medicare; its pharmacy is creditable, so a
